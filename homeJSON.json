@@ -1,0 +1,195 @@
+ {
+  "pt": {
+    "header": {
+      "title": "Eficiência e segurança para o sucesso do seu negócio",
+      "cta": "Faça uma cotação"
+    },
+    "section1": [
+      {
+        "title": "Serviços de frete terrestre",
+        "icon": "/assets/truck.svg",
+        "description": "Transporte rodoviário ágil e seguro para conectar sua carga aos principais portos e aeroportos."
+      },
+      {
+        "title": "Soluções de frete marítimo",
+        "icon": "/assets/ship.svg",
+        "description": "Envios internacionais eficientes, com opções flexíveis para atender às suas necessidades logísticas."
+      },
+      {
+        "title": "Soluções de frete aéreo",
+        "icon": "/assets/plane.svg",
+        "description": "Rapidez e confiabilidade para entregas urgentes e estratégicas em qualquer parte do mundo."
+      }
+    ],
+    "section2": {
+      "content": {
+        "image": "/assets/section-2-img.webp",
+        "imgAlt": "",
+        "title": "A Rolimex está preparada para atender qualquer necessidade em comércio exterior",
+        "description": "A Rolimex criou uma filosofia de trabalho baseada nas necessidades de cada cliente, pela qual cada etapa do processo de importação ou exportação recebe um tratamento sob medida garantindo total segurança, agilidade, eficiência e principalmente menores custos."
+      },
+      "listItems": [
+        {
+          "icon": "/assets/verified.svg",
+          "text": "Exportação"
+        },
+        {
+          "icon": "/assets/verified.svg",
+          "text": "Radar"
+        },
+        {
+          "icon": "/assets/verified.svg",
+          "text": "Importação"
+        },
+        {
+          "icon": "/assets/verified.svg",
+          "text": "Logística"
+        }
+      ]
+    },
+    "section3": {
+      "title": "Conheça nossa atuação e serviços",
+      "cards": [
+        {
+          "title": "Logística Globalizada",
+          "image": "/assets/card1.webp",
+          "description": "Proporcionamos serviços de Logística em Comércio Exterior, contando com parcerias sólidas em toda área em que atuamos Proporcionamos serviços de Logística em Comércio Exterior, contando com parcerias sólidas em toda área em que atuamos.",
+          "href": "/servicos",
+          "cta": "Leia mais"
+        },
+        {
+          "title": "Assessoria completa",
+          "image": "/assets/card2.webp",
+          "description": "Serviços de assessoria, consultoria e logística de comércio exterior para empresas de todos os portes e Serviços de assessoria, consultoria e logística de comércio exterior para empresas de todos os portes e.",
+          "href": "/servicos",
+          "cta": "Leia mais"
+        },
+        {
+          "title": "Operações de importação",
+          "image": "/assets/card3.webp",
+          "description": "Credenciamento junto às Inspetorias da Receita Federal do Brasil; Habilitação no RADAR / SISCOMEX de Pessoa Física ou Credenciamento junto às Inspetorias da Receita Federal do Brasil; Habilitação no RADAR / SISCOMEX de Pessoa Física ou.",
+          "href": "/servicos",
+          "cta": "Leia mais"
+        },
+        {
+          "title": "Agronegócios",
+          "image": "/assets/card4.webp",
+          "description": "Oferecemos soluções completas para cada desafio logístico, comercial ou financeiro, sempre em busca do êxito procuramos Oferecemos soluções completas para cada desafio logístico, comercial ou financeiro, sempre em busca do êxito procuramos.",
+          "href": "/servicos",
+          "cta": "Leia mais"
+        }
+      ],
+      "cta": "Conheça todos os nossos serviços",
+      "href": "/servicos"
+    },
+    "section4": {
+      "title": "Por que escolher a Rolimex?",
+      "description": "Temos profissionais com visão de mercado em larga escala, alguns possuem mais de 25 anos de experiência na área. Com isso conseguimos suprir toda e qualquer logística, resultando em um custo final da mercadoria reduzido, porém dentro realidade de mercado.",
+      "infoText": {
+        "top": "Desde",
+        "bottom": "2004",
+        "right": "Trabalhamos sem burocracia, com qualquer tipo de produto, com agilidade e segurança, garantindo sua mercadoria em tempo certo, e ainda oferecendo follow-up dos embarques até sua efetivação."
+      }
+    },
+    "section6": {
+      "title": "Entre em contato conosco",
+      "subtitle": "Quer saber melhor sobre algum de nossos serviços ou tem alguma dúvida? Preencha o formulário que em breve entraremos em contato."
+    }
+  },
+  "en": {
+    "header": {
+      "title": "Efficiency and security to drive your business success.",
+      "cta": "Get a quote"
+    },
+    "section1": [
+      {
+        "title": "Road Freight Services",
+        "icon": "/assets/truck.svg",
+        "description": "Fast and secure ground transportation connecting your cargo to major ports and airports."
+      },
+      {
+        "title": "Ocean Freight Solutions",
+        "icon": "/assets/ship.svg",
+        "description": "Efficient international shipping with flexible options to meet your logistics needs."
+      },
+      {
+        "title": "Air Freight Solutions",
+        "icon": "/assets/plane.svg",
+        "description": "Speed and reliability for urgent and strategic deliveries anywhere in the world."
+      }
+    ],
+    "section2": {
+      "content": {
+        "image": "/assets/section-2-img.webp",
+        "imgAlt": "",
+        "title": "Rolimex is ready to meet any foreign trade need",
+        "description": "Rolimex has developed a customer-centered work philosophy, ensuring that each step of the import or export process receives a tailored approach—delivering total security, agility, efficiency, and, above all, reduced costs."
+      },
+      "listItems": [
+        {
+          "icon": "/assets/verified.svg",
+          "text": "Export"
+        },
+        {
+          "icon": "/assets/verified.svg",
+          "text": "Radar"
+        },
+        {
+          "icon": "/assets/verified.svg",
+          "text": "Import"
+        },
+        {
+          "icon": "/assets/verified.svg",
+          "text": "Logistics"
+        }
+      ]
+    },
+    "section3": {
+      "title": "Discover all our services",
+      "cards": [
+        {
+          "title": "Global Logistics",
+          "image": "/assets/card1.webp",
+          "description": "We provide Foreign Trade Logistics services, supported by solid partnerships in every area we operate in...",
+          "href": "/",
+          "cta": "Read more"
+        },
+        {
+          "title": "Comprehensive Advisory",
+          "image": "/assets/card2.webp",
+          "description": "Advisory, consulting, and foreign trade logistics services for companies of all sizes...",
+          "href": "/",
+          "cta": "Read more"
+        },
+        {
+          "title": "Import Operations",
+          "image": "/assets/card3.webp",
+          "description": "Registration with the Brazilian Federal Revenue Offices; RADAR / SISCOMEX licensing for individuals or companies...",
+          "href": "/",
+          "cta": "Read more"
+        },
+        {
+          "title": "Agribusiness",
+          "image": "/assets/card4.webp",
+          "description": "We offer complete solutions for every logistical, commercial, or financial challenge—always aiming for success...",
+          "href": "/",
+          "cta": "Read more"
+        }
+      ],
+      "cta": "Discover all our services"
+    },
+    "section4": {
+      "title": "Why choose Rolimex?",
+      "description": "We have professionals with broad market insight—some with over 25 years of experience in the field. This allows us to meet any and all logistics demands, resulting in reduced final costs for your goods, while staying aligned with market standards.",
+      "infoText": {
+        "top": "Since",
+        "bottom": "2004",
+        "right": "We operate without bureaucracy, handling all types of products with speed and security, ensuring your cargo arrives on time. We also offer continuous follow-up from shipment to completion."
+      }
+    },
+    "section6": {
+      "title": "Get in touch with us",
+      "subtitle": "Want to learn more about our services or have any questions? Fill out the form and we’ll contact you shortly."
+    }
+  }
+}
